@@ -2,4 +2,4 @@
 
 
 Pages:
-[Useful templates, links and tools](https://github.com/ua-data7/chatur-ui/wiki/Useful-template,-links-and-tools)
+- [Useful templates, links and tools](https://github.com/ua-data7/chatur-ui/wiki/Useful-template,-links-and-tools)
